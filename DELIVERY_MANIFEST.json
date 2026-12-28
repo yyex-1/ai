@@ -180,6 +180,56 @@
     "bytes": 16920
   },
   {
+    "path": "history/01-第一轮检查与上线方案-2026-12-09.md",
+    "sha256": "33bc7045a2deda6859f6ee4042cc249272278d6de9eb0500d0fbf59938a29f8e",
+    "bytes": 6310
+  },
+  {
+    "path": "history/02-无邮箱账号方案与验证-2026-12-09.md",
+    "sha256": "7c785bdd84c6e6fd845c1d1b11e8294ac571b285920ee061dd24b790d448a494",
+    "bytes": 5997
+  },
+  {
+    "path": "history/03-第三轮实施与验证报告-2026-12-09.md",
+    "sha256": "0b86b843adab24db14a1840064850c6114dcc56aaea2a90fa17df918a7850c29",
+    "bytes": 8079
+  },
+  {
+    "path": "history/04-第五轮本地智能体实施与验证报告.md",
+    "sha256": "be851043a625647f75e4813d691505729b546c5f081de7a56cc36d3c09c98cc2",
+    "bytes": 6509
+  },
+  {
+    "path": "history/05-第六轮课表导入实施与验证报告.md",
+    "sha256": "3be7d6ef40ced3c00a684e59f7ab1b9f3529849c76fd314aedf9a136fd67d711",
+    "bytes": 7439
+  },
+  {
+    "path": "history/06-第七轮课表识别实施与验证报告.md",
+    "sha256": "660fcc8645b28fd1534329bd555199664634e86a4cbd9887d3732b85f4aa9682",
+    "bytes": 8841
+  },
+  {
+    "path": "history/07-第九轮本地任务提醒实施与验收报告.md",
+    "sha256": "78dea000903379ee7294a53f801e455f47c3fbb94e4a2f6798e3a57341cc20f5",
+    "bytes": 6204
+  },
+  {
+    "path": "history/08-第十轮本地版整理与交付报告.md",
+    "sha256": "82d20717e28600264ed662ee62e952452b8c99bd81bdbbe27cf0ca54cf43fc46",
+    "bytes": 7371
+  },
+  {
+    "path": "history/local-history-evidence.json",
+    "sha256": "372ce3307ab58a1e550e5a2790215d383a7ea285694d6860afec01dc9c2ac744",
+    "bytes": 19190
+  },
+  {
+    "path": "history/README.md",
+    "sha256": "5f39da5b7273ea6a0d0aab6ebbe55c5d3f97f384b0b01a3703349531a03d2a40",
+    "bytes": 4276
+  },
+  {
     "path": "hosting_preflight.py",
     "sha256": "b6928e9833b4eb80561b5b0fff472ba6634d36d49e5ea97bc205efa33e574c1e",
     "bytes": 4694
@@ -246,8 +296,8 @@
   },
   {
     "path": "README.md",
-    "sha256": "2c466cc1b53b9d8529a6072bf6ea3be62e8e227b84fa3c87883002c7d60e9071",
-    "bytes": 3875
+    "sha256": "9f596eefc97c4fb303b0fe2edaa0b4ead76df2139a53f0350d09e68ebbb78e61",
+    "bytes": 4012
   },
   {
     "path": "recurring.py",
