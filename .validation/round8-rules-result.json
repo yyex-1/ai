@@ -1,0 +1,8 @@
+{
+  "scope": "new marked synthetic dataset only",
+  "checks": 15,
+  "failures": 0,
+  "errors": 0,
+  "real_model_calls": 0,
+  "dataset": "verify-r8-rules-86c77cb823fd"
+}
