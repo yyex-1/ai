@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-28",
+  "source": "current clean source copy; synthetic data; no external model calls",
+  "cases": [
+    {
+      "case": "__main__.Rules.test_backup_restore_schema_and_restart_init",
+      "seconds": 0.076517,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_cancel_supersede_and_untrusted_body",
+      "seconds": 0.103254,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_confirm_concurrent_and_isolation",
+      "seconds": 0.118482,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_courses_fixed_completed_past_rest_priority_and_deadline",
+      "seconds": 0.107208,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_manual_edit_shares_occurrence_and_rule_next_extension",
+      "seconds": 0.134842,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_multiday_deadline_no_late_scheduling_and_reminder_safe_undo",
+      "seconds": 0.076561,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_one_future_update_delete_and_undo",
+      "seconds": 0.151648,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_priority_and_daily_limit",
+      "seconds": 0.165388,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_reminder_complete_cancel_manual_and_sync",
+      "seconds": 0.223362,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_rolling_extension_cancelled_range",
+      "seconds": 0.147353,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_rule_dates_parse_and_bounds",
+      "seconds": 0.064069,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_time_change_and_no_other_moves",
+      "seconds": 0.082857,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_today_clock_changes_locked_conflicts_and_plan_expiry",
+      "seconds": 0.098709,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_undo_confirm_rechecks_reminder_after_preview",
+      "seconds": 0.088912,
+      "passed": true,
+      "description": null
+    },
+    {
+      "case": "__main__.Rules.test_versions_undo_refuses_later_edit_and_atomic_rollback",
+      "seconds": 0.118766,
+      "passed": true,
+      "description": null
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "total_case_seconds": 1.757928
+}

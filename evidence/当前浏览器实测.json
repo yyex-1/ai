@@ -1,0 +1,255 @@
+{
+  "preview": {
+    "changes": [
+      {
+        "after": {
+          "date": "2027-01-04",
+          "done": false,
+          "end": "20:00",
+          "id": "work-9d6061edaee04a21a2bf02bb4e90c8d5",
+          "name": "复习英语",
+          "start": "19:30",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-2e4cfaed09ff4158963d2525fe112d6a",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-06",
+          "done": false,
+          "end": "18:30",
+          "id": "work-d830e1f7b88b4ad2bf74949c1000b2fa",
+          "name": "复习英语",
+          "start": "18:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-0f730a4277064375bd2590f2ac9f5879",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-08",
+          "done": false,
+          "end": "18:30",
+          "id": "work-4bc6b15fbae740e2a22541777842f6b1",
+          "name": "复习英语",
+          "start": "18:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-01c7d939c72143a1b0839e56fd2283cc",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-11",
+          "done": false,
+          "end": "19:30",
+          "id": "work-ffa1cfff9b7d4cc8abe7ce6d9e844063",
+          "name": "复习英语",
+          "start": "19:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-a78fc6639af94ecba6c6698a75625e76",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-13",
+          "done": false,
+          "end": "18:30",
+          "id": "work-9c7143ead1804ea5bbfa35518786d92b",
+          "name": "复习英语",
+          "start": "18:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-18bcb67e55ed46d3a18b4d20d65a85d2",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-15",
+          "done": false,
+          "end": "18:30",
+          "id": "work-a7b07e92ac6d466394c01a05db46cf22",
+          "name": "复习英语",
+          "start": "18:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-d6066658de6c4704b9213e2c310b2d5d",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-18",
+          "done": false,
+          "end": "19:30",
+          "id": "work-5902000f0220494f8b945b6153e13b3d",
+          "name": "复习英语",
+          "start": "19:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-4eb167c4eaad45038d0bab09ce5693f2",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-20",
+          "done": false,
+          "end": "18:30",
+          "id": "work-42d807c11c234f2ab4ae4f6aa6f41186",
+          "name": "复习英语",
+          "start": "18:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-664a1a10830e4e0b9b4802e194b9667c",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-22",
+          "done": false,
+          "end": "18:30",
+          "id": "work-968e76d990884e408017fc18271628cc",
+          "name": "复习英语",
+          "start": "18:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-77d361e1af9a4f65843a81de7123f8ba",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-25",
+          "done": false,
+          "end": "19:30",
+          "id": "work-9b017cab8eb44000bccf0554fb554a28",
+          "name": "复习英语",
+          "start": "19:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-36c76748a5b0423d8d40256cfe5c2467",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-27",
+          "done": false,
+          "end": "18:30",
+          "id": "work-9cd697dd61d043a6a67fe6430bed36ca",
+          "name": "复习英语",
+          "start": "18:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-666804c8c6b0477084613dc0f8681197",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      },
+      {
+        "after": {
+          "date": "2027-01-29",
+          "done": false,
+          "end": "18:30",
+          "id": "work-c0d521c61d1d4e78b6dc1a2dd2c113a7",
+          "name": "复习英语",
+          "start": "18:00",
+          "type": "study"
+        },
+        "before": null,
+        "item_id": "occ-4fb59aec7b124aa9bfd59097e55e5101",
+        "kind": "create",
+        "reason": "利用空闲时段；保留全部已有安排"
+      }
+    ],
+    "created": "2026-12-28T11:09:13.661064+08:00",
+    "dates": [
+      "2027-01-04",
+      "2027-01-06",
+      "2027-01-08",
+      "2027-01-11",
+      "2027-01-13",
+      "2027-01-15",
+      "2027-01-18",
+      "2027-01-20",
+      "2027-01-22",
+      "2027-01-25",
+      "2027-01-27",
+      "2027-01-29"
+    ],
+    "description": "创建重复任务",
+    "estimated_count": 12,
+    "expires": 1798429153.661064,
+    "id": "plan-440011075941499398fd4d7aa54583d8",
+    "impact": "已有安排全部保留，不自动移动。未排入时间的任务仍保留为待完成。",
+    "kept": 2,
+    "pending_count": 0,
+    "revision": 3,
+    "rule": {
+      "count": null,
+      "deadline_date": null,
+      "deadline_time": "23:59",
+      "duration": 30,
+      "end_date": "2027-01-31",
+      "frequency": "weekly",
+      "generated_until": "2027-01-29",
+      "id": "task-a6fb9ad42a3b4071968f82b5c87dcce3",
+      "priority": 3,
+      "reminder": null,
+      "rolling": false,
+      "start_date": "2027-01-04",
+      "start_time": null,
+      "status": "active",
+      "timezone": "本机时区 中国标准时间 UTC+0800",
+      "title": "复习英语",
+      "weekdays": [
+        1,
+        3,
+        5
+      ]
+    },
+    "status": "pending",
+    "strategy": "schedule",
+    "timezone": "本机时区 中国标准时间 UTC+0800",
+    "unscheduled": [],
+    "result": null
+  },
+  "before_events": 2,
+  "after_events": 14,
+  "final_task_items": 12,
+  "final_statuses": [
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled",
+    "scheduled"
+  ],
+  "video_saved": true
+}

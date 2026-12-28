@@ -1,0 +1,8 @@
+{
+  "scope": "round5 mocked model, temporary synthetic databases only",
+  "real_api_verified": false,
+  "tests": 29,
+  "failures": 0,
+  "errors": 0,
+  "passed": true
+}

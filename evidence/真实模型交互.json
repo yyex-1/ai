@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-28",
+  "first_create_elapsed_ms": 2480.7,
+  "history": {
+    "turns": [
+      {
+        "request_id": "course-live-final-20261228",
+        "message": "请在2027年1月6日下午五点至六点添加“演示复习讨论”。",
+        "status": "confirmed",
+        "reply": "日程已保存",
+        "created_at": 1798427081689,
+        "expires_at": 1798427981,
+        "proposal": {
+          "action": "create",
+          "before": null,
+          "after": {
+            "id": "ai-course-live-final-20261228",
+            "name": "演示复习讨论",
+            "date": "2027-01-06",
+            "start": "17:00",
+            "end": "18:00",
+            "type": "personal",
+            "done": false
+          },
+          "defaults": [
+            "不设置提醒；本轮不设置系统闹钟"
+          ]
+        },
+        "result": {
+          "action": "create",
+          "event_id": "ai-course-live-final-20261228",
+          "revision": 1,
+          "message": "日程已保存"
+        }
+      },
+      {
+        "request_id": "course-query-20261228",
+        "message": "查询2027年1月6日的个人日程",
+        "status": "answered",
+        "reply": "2027-01-06 的个人日程：\n17:00—18:00 演示复习讨论",
+        "created_at": 1798427112663,
+        "expires_at": 1798428012,
+        "proposal": null
+      },
+      {
+        "request_id": "course-ambiguous-20261228",
+        "message": "明天五点安排复习",
+        "status": "clarify",
+        "reply": "“明天五点”是指 2026-12-29 的上午 5:00 还是下午 17:00？另外复习时长需要多久？",
+        "created_at": 1798427114170,
+        "expires_at": 1798428014,
+        "proposal": null
+      },
+      {
+        "request_id": "course-conflict-20261228",
+        "message": "请在2027年1月6日17:30至18:30新增“冲突测试复习”。",
+        "status": "blocked",
+        "reply": "检测到时间冲突：日程「冲突测试复习」与「演示复习讨论」重叠，请选择其他时段。请修改方案；不会自动挪动其他日程。",
+        "created_at": 1798427116421,
+        "expires_at": 1798428016,
+        "proposal": {
+          "action": "create",
+          "before": null,
+          "after": {
+            "id": "ai-course-conflict-20261228",
+            "name": "冲突测试复习",
+            "date": "2027-01-06",
+            "start": "17:30",
+            "end": "18:30",
+            "type": "personal",
+            "done": false
+          },
+          "defaults": [
+            "不设置提醒；本轮不设置系统闹钟"
+          ]
+        }
+      }
+    ],
+    "model_configured": true
+  },
+  "state": {
+    "profile": {
+      "nickname": "同学",
+      "major": "",
+      "grade": "",
+      "school": "",
+      "className": "",
+      "studentId": ""
+    },
+    "semester": {
+      "name": "",
+      "start": "",
+      "weeks": 20
+    },
+    "preferences": {
+      "start": "18:00",
+      "end": "22:00",
+      "limit": 4,
+      "session": 60,
+      "rest": 10,
+      "reminders_enabled": false,
+      "reminder_lead": 10,
+      "reminder_desktop": false,
+      "reminder_sound": false
+    },
+    "draft": null,
+    "revision": 1,
+    "courses": [],
+    "events": [
+      {
+        "id": "ai-course-live-final-20261228",
+        "name": "演示复习讨论",
+        "date": "2027-01-06",
+        "start": "17:00",
+        "end": "18:00",
+        "type": "personal",
+        "done": false
+      }
+    ],
+    "messages": []
+  }
+}
