@@ -1,0 +1,44 @@
+{
+  "name": "calendar_proposal",
+  "description": "只生成日历操作的待确认提案，绝不表示已写入。含糊时追问。",
+  "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "action"
+    ],
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "date": {
+        "type": "string"
+      },
+      "start": {
+        "type": "string"
+      },
+      "end": {
+        "type": "string"
+      },
+      "notes": {
+        "type": "string"
+      },
+      "target_id": {
+        "type": "string"
+      },
+      "question": {
+        "type": "string"
+      },
+      "action": {
+        "type": "string",
+        "enum": [
+          "clarify",
+          "query",
+          "create",
+          "update",
+          "delete"
+        ]
+      }
+    }
+  }
+}
