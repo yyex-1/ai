@@ -1,0 +1,43 @@
+.file-section { min-width:0; }
+.visually-hidden-input { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.course-import-actions { min-width:0; max-width:100%; flex:1 1 100%; }
+.profile-panel .course-section-header { flex-wrap:wrap; }
+.profile-panel .week-course-preview>div { min-width:0; overflow-wrap:anywhere; }
+.file-heading { display:flex; justify-content:flex-end; gap:20px; align-items:center; margin-bottom:18px; }
+.file-heading h2 { margin:0 0 8px; font-size:20px; }
+.file-heading p,.file-quota,.term-card p { color:#84798f; font-size:13px; line-height:1.7; }
+.file-picker { position:relative; overflow:hidden; white-space:nowrap; cursor:pointer; }
+.file-picker input { position:absolute; inset:0; opacity:0; cursor:pointer; width:100%; }
+.file-feedback { color:#965071; min-height:22px; line-height:1.7; overflow-wrap:anywhere; }
+.file-card,.term-card { display:flex; justify-content:space-between; align-items:center; gap:18px; border-top:1px solid #eee9f3; padding:20px 0; }
+.file-card strong,.term-card strong { overflow-wrap:anywhere; font-size:14px; }
+.file-card small { display:block; margin-top:6px; color:#968ba1; }
+.file-actions { display:flex; flex-wrap:wrap; gap:8px; flex-shrink:0; }
+.file-actions .button { font-size:12px; padding:8px 12px; text-decoration:none; }
+.file-image-preview { display:block; max-width:100%; max-height:62vh; object-fit:contain; margin:auto; }
+.file-table-scroll { overflow:auto; max-width:100%; max-height:52vh; }
+.file-table { border-collapse:collapse; font-size:12px; }
+.file-table td { padding:8px 12px; border:1px solid #eee9f3; white-space:pre-wrap; min-width:60px; }
+.file-review-list { max-height:46vh; overflow:auto; padding-right:8px; }
+.import-row { padding:12px 0; border-bottom:1px solid #eee9f3; font-size:13px; overflow-wrap:anywhere; }
+.import-row p { line-height:1.7; }
+.file-conflict,.has-error { color:#985267; font-size:13px; line-height:1.7; }
+.file-check { display:flex; align-items:flex-start; gap:8px; font-size:13px; margin:15px 0; line-height:1.7; }
+.file-check input { width:auto; margin-top:5px; }
+.agent-attach { flex:0 0 auto; min-height:36px; border:1px solid #e6e3f0; border-radius:10px; background:#f8f7fc; color:#7664db; padding:0 11px; font-size:11px; white-space:nowrap; }
+.agent-course-card { min-width:0; overflow-wrap:anywhere; background:#fff; border:1px solid #edeaf4; border-radius:15px; padding:17px; margin:12px 0; box-shadow:0 8px 30px #39334c04; }
+.agent-course-card>strong { display:block; margin-bottom:10px; }
+.agent-course-card>p { line-height:1.75; }
+.agent-course-card .field { margin:13px 0; }
+.agent-course-card textarea { width:100%; max-width:100%; resize:vertical; border:1px solid #e9e4f0; border-radius:8px; padding:10px; }
+.agent-course-card .plan-actions { flex-wrap:wrap; }
+.profile-tabs { overflow-x:auto; }
+@media(max-width:650px) {
+  .profile-tabs { justify-content:flex-start; gap:4px; }
+  .profile-tabs button { flex:0 0 auto; white-space:nowrap; min-height:44px; padding:12px 14px; }
+  .file-heading,.file-card,.term-card { align-items:stretch; flex-direction:column; gap:12px; }
+  .file-actions { flex-shrink:1; }
+  .file-actions .button { min-height:40px; }
+  .file-heading>.button,.file-picker { align-self:flex-start; }
+  .agent-attach { min-height:40px; padding:0 9px; }
+}

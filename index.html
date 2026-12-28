@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#7664db"><title>学序 · 让学习有自己的节奏</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="calendar.css">
+  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="files.css">
+  <link rel="stylesheet" href="reminders.css">
+  <link rel="stylesheet" href="tasks.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#assistant"><span class="brand-mark">✳</span><span>学序<small>STUDY AT YOUR PACE</small></span></a>
+      <nav aria-label="主导航"><a href="#assistant" data-page="assistant"><span>✧</span> 智能体</a><a href="#calendar" data-page="calendar"><span>▦</span> 日历日程</a><a href="#tasks" data-page="tasks"><span>&#10003;</span> 任务排程</a><a href="#profile" data-page="profile"><span>♙</span> 个人中心</a></nav>
+      <div class="header-right"><span class="prototype-label" id="storage-status">正在读取数据…</span><button class="text-button account-control" id="account-settings" hidden>账号设置</button><button class="text-button account-control" id="account-logout" hidden>退出</button><button class="icon-button" id="notification" aria-label="查看提醒">♧<i></i></button><a href="#profile" class="avatar small-avatar" aria-label="打开个人中心">同</a></div>
+    </header>
+    <p id="local-mode-status" class="inline-info" hidden role="status"></p>
+    <main id="main"></main>
+    <footer class="app-footer"><span><i class="status-dot"></i> 留一点从容，给每一天。</span><span>学序 / YOUR PERSONAL STUDY SPACE</span></footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dialog"><form id="dialog-form"><div class="dialog-title"><h2 id="dialog-title"></h2><button type="button" class="icon-button" id="dialog-close" aria-label="关闭">×</button></div><div id="dialog-body"></div><div class="dialog-actions"><button type="button" class="button secondary" id="dialog-cancel">取消</button><button class="button primary" type="submit">保存</button></div></form></dialog>
+  <script src="auth.js"></script>
+  <script src="files.js"></script>
+  <script src="agent.js"></script>
+  <script src="reminders.js"></script>
+  <script src="tasks.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

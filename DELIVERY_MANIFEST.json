@@ -1,0 +1,397 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "ecfac9086f7c03d2a77a18270ae6b36d03f177acd3316f8fd38d01a1c6ae9276",
+    "bytes": 129
+  },
+  {
+    "path": ".validation/round5-tests-result.json",
+    "sha256": "96b69d76c543b32d4299529504c1e08ab7686bb9746ae7e01746ca38fd841e79",
+    "bytes": 174
+  },
+  {
+    "path": ".validation/round5_tests.py",
+    "sha256": "c58adcf5891102e57bea38d8610371fe9340467f58cd50081bf6b144b083e862",
+    "bytes": 1084
+  },
+  {
+    "path": ".validation/round8-rules-result.json",
+    "sha256": "8a68ee72c05ed23c3096d0e0939d0553a83bc4b2792530d0c8785c3ba29489f9",
+    "bytes": 175
+  },
+  {
+    "path": ".validation/round8_fixture.py",
+    "sha256": "ab80640a20b8b0d683463bf17bcd4400c75b79d991384a5221fb05a5104306fc",
+    "bytes": 518
+  },
+  {
+    "path": ".validation/round8_rules.py",
+    "sha256": "ced7ecdf91aef1bf0e50eec1da315a74a4683919ad49fcf4d26a2410996109df",
+    "bytes": 19279
+  },
+  {
+    "path": ".validation/round9-api-result.json",
+    "sha256": "620c0c34b846372014d0155f6926c84ffeee68c125ac28ca0aaf145e65a3279c",
+    "bytes": 4434
+  },
+  {
+    "path": ".validation/round9_backup_verify.py",
+    "sha256": "6c0e6c4eb0055c5caa7fc0b2c6cac78350c07a97d8b21f212e38196da036b39b",
+    "bytes": 2902
+  },
+  {
+    "path": ".validation/round9_regression.py",
+    "sha256": "536927cd3ad6fe531072cc06918507dee1df7d7e917c461418a79191a2d5b6c0",
+    "bytes": 2473
+  },
+  {
+    "path": ".validation/round9_restart_check.py",
+    "sha256": "c87a917aad95474f56d1c67e91a3a4152158160695262413cae2ffbf3bf9fcb9",
+    "bytes": 949
+  },
+  {
+    "path": ".validation/round9_verify.py",
+    "sha256": "7588214ab7d74d89a393b8a093634d34940b4d93e9b3a72b309dcb4e482f9505",
+    "bytes": 13306
+  },
+  {
+    "path": "accounts.py",
+    "sha256": "f0a330598bf3cc45ea8307a9b5d9964e46ad404d7f4fb7b99b18d02650e93d49",
+    "bytes": 8668
+  },
+  {
+    "path": "agent.js",
+    "sha256": "b50b8c3797462bddefebb708e5043318ea9edccde519591703f6679160ed1e33",
+    "bytes": 22139
+  },
+  {
+    "path": "app.js",
+    "sha256": "5be53774552c5ede97291a1a478a95cb327ddd8e9efb4027f34f72d3223f2efe",
+    "bytes": 46199
+  },
+  {
+    "path": "attachments.py",
+    "sha256": "273924a3c0c528cc76dc724df6fcb29edbfb12f49382604251c3a6d6f6d5c3da",
+    "bytes": 22239
+  },
+  {
+    "path": "auth.css",
+    "sha256": "4a4232b0416dc82cf4edbf6f82e905fb7b1ebda3f8a0d2e0fa5e27e8406c9bf6",
+    "bytes": 2329
+  },
+  {
+    "path": "auth.js",
+    "sha256": "80e0f88c1609475fe1c60000d25ecd14ad7de8554325d8cf5aff21f70ff16d9b",
+    "bytes": 13910
+  },
+  {
+    "path": "backup_bundle.py",
+    "sha256": "0e0171eb22107fb658bf69f535c7dfc2cc072af3ca91c26e55af158c3545249d",
+    "bytes": 6793
+  },
+  {
+    "path": "backup_database.py",
+    "sha256": "ec0d81fb4c32c2b60b8dcd61fea9494c4c8665c743020e7aead099c17f3b7afb",
+    "bytes": 1037
+  },
+  {
+    "path": "build_cloud_release.py",
+    "sha256": "4fbab4d00c4499782f1c7cb72471b85ae6305735051df70726d11b8a61698cfc",
+    "bytes": 1873
+  },
+  {
+    "path": "build_release.py",
+    "sha256": "a58294389e9a7845f8e4e34ae9cb2ccb4dba7cdef66422329448294cb8070702",
+    "bytes": 1692
+  },
+  {
+    "path": "calendar.css",
+    "sha256": "c031f71e0dccdb49fa803f1dfb07b87d24b888a159ebdc21cfa7fa3e996d0ce5",
+    "bytes": 2575
+  },
+  {
+    "path": "calendar_agent.py",
+    "sha256": "d167feaa6a8554c371863b4b89cb2bdb347f897b2a7276260ea7557515986e0c",
+    "bytes": 17568
+  },
+  {
+    "path": "cloud_backup.py",
+    "sha256": "1c3b27ce5aa724a5f3498185f41963190d8c9ee72149ec0c0798f36bf509ecd7",
+    "bytes": 7402
+  },
+  {
+    "path": "config.py",
+    "sha256": "006ed883a13b2587cefb75168d063c4238384da6546a255748364a6a4acb542f",
+    "bytes": 4219
+  },
+  {
+    "path": "course_agent_import.py",
+    "sha256": "0058212b891893bf294f064f05837eaf06daad70e399f51c57f5d4d54761ff93",
+    "bytes": 46379
+  },
+  {
+    "path": "course_import.py",
+    "sha256": "013ce8fc8d4360531d60353a183f3f4cc1e903edb79d3770717b750bb3888251",
+    "bytes": 18988
+  },
+  {
+    "path": "course_source_manifest.json",
+    "sha256": "c7d85e4e1f5eadbef574701013e65b134cd12c3ef0edaa422a70120c6365b03b",
+    "bytes": 7075
+  },
+  {
+    "path": "evidence/当前排程测试.json",
+    "sha256": "ddd927ccd0e3476186a3c1bc4d159e0c5dcc7d4c9d9f8ac04a4848de1d25f40a",
+    "bytes": 2785
+  },
+  {
+    "path": "evidence/当前浏览器实测.json",
+    "sha256": "db1bbe7f3531791c8e3bed0c3b48c284b4fc63977d8c79cf4405bcdaf1e1ca6c",
+    "bytes": 7144
+  },
+  {
+    "path": "evidence/提醒88个检查点.json",
+    "sha256": "620c0c34b846372014d0155f6926c84ffeee68c125ac28ca0aaf145e65a3279c",
+    "bytes": 4434
+  },
+  {
+    "path": "evidence/模拟模型29项.json",
+    "sha256": "96b69d76c543b32d4299529504c1e08ab7686bb9746ae7e01746ca38fd841e79",
+    "bytes": 174
+  },
+  {
+    "path": "evidence/真实模型交互.json",
+    "sha256": "9075202e88a76cad1c81c4576c2a7275b3dd7c2625b2030f70ed59e04760dcd4",
+    "bytes": 3519
+  },
+  {
+    "path": "evidence/真实模型延期与历史.json",
+    "sha256": "c8c66d4b33036d1bc2f521036f94a537b575154191bf15df0af829c98102e5e6",
+    "bytes": 5045
+  },
+  {
+    "path": "files.css",
+    "sha256": "ad1313a59f29eb16415be4a59ceca237197dc7e1d167f117edda40b2230add51",
+    "bytes": 3381
+  },
+  {
+    "path": "files.js",
+    "sha256": "476077c15fe3a6364df3ff8781a1dbfc9c0fe933e1a8aeb7da5b984192d8743d",
+    "bytes": 16920
+  },
+  {
+    "path": "hosting_preflight.py",
+    "sha256": "b6928e9833b4eb80561b5b0fff472ba6634d36d49e5ea97bc205efa33e574c1e",
+    "bytes": 4694
+  },
+  {
+    "path": "index.html",
+    "sha256": "37c22d60bd61ce53c1e4c5d8c229ea4e155df049ae67e2badbd42440595c9aa7",
+    "bytes": 2528
+  },
+  {
+    "path": "initialize_courses.py",
+    "sha256": "9247562d57729fad961f42df5f2eca1b8af562c48139978b294e318673dba833",
+    "bytes": 2650
+  },
+  {
+    "path": "local_ark.py",
+    "sha256": "ec90fd317356fdfe05f9ea9cb40e7a83b476f09fa0309d0bd430b5b22c431b01",
+    "bytes": 6891
+  },
+  {
+    "path": "local_compat.py",
+    "sha256": "a36ecadb295a780b4829c44ee10f1ac2b3c1635013bcd3506570afffbf4b50c0",
+    "bytes": 1058
+  },
+  {
+    "path": "local_test.py",
+    "sha256": "a5ce0ded65bd688f2ef3eadc859afca2fcfa955542efc47c8353793366894c55",
+    "bytes": 10851
+  },
+  {
+    "path": "mailer.py",
+    "sha256": "a4423c435e1f877134ee2d731b167dc8a0623bef2a25dc2268c8a6ba20f6a8f4",
+    "bytes": 5396
+  },
+  {
+    "path": "model_config.py",
+    "sha256": "a0f4260ad44b7bc3798750d997d50a8d7b914879a782646767911b1c4ee62758",
+    "bytes": 9252
+  },
+  {
+    "path": "object_store.py",
+    "sha256": "c56190035fee55c5668b3c9b557336c6c51d77cc56d0ebfba1853bf35e6df25a",
+    "bytes": 3041
+  },
+  {
+    "path": "pg_backend.py",
+    "sha256": "991a2765becca4c006f0a5fac5dd6bccc2cfefaf5e6a6a5a68ec5b130e5010d0",
+    "bytes": 11477
+  },
+  {
+    "path": "prompts/calendar_system_source.txt",
+    "sha256": "5ebd444083415f9282e505d6930db83ac7d7d8aae88455d2a243933281a50e75",
+    "bytes": 1015
+  },
+  {
+    "path": "prompts/calendar_tool.json",
+    "sha256": "7f8fe4a525ba3953dde2704a82c0cda4ee30aaa404f89313a23c3591642f81ff",
+    "bytes": 867
+  },
+  {
+    "path": "proxy_security.py",
+    "sha256": "b040bd729f403896950de004e4ec4371876efd39f3174f345c0c2f33a6116816",
+    "bytes": 1915
+  },
+  {
+    "path": "README.md",
+    "sha256": "2c466cc1b53b9d8529a6072bf6ea3be62e8e227b84fa3c87883002c7d60e9071",
+    "bytes": 3875
+  },
+  {
+    "path": "recurring.py",
+    "sha256": "08054b7e295b39c8c04a0d192dc467de54a27c1d78540a36fd2999b7789879bd",
+    "bytes": 120
+  },
+  {
+    "path": "release_local.py",
+    "sha256": "d4c21e9eb20263bffdfabca70dca4d6f5821b6a8dd7a7b58d113f10c916d7e53",
+    "bytes": 2303
+  },
+  {
+    "path": "reminders.css",
+    "sha256": "1402114d3c12e8fb2db48c7806596a546f6bc85ede3b16c51191d34eed0904eb",
+    "bytes": 1716
+  },
+  {
+    "path": "reminders.js",
+    "sha256": "5ac84da99efcb22d58e4f2552f6b5d3430cbde559cac09b67c8efae44ad43076",
+    "bytes": 11934
+  },
+  {
+    "path": "reminders.py",
+    "sha256": "8977ae0f9a3a581b1e47a39e570bc3ae750f5dae7342979b7d4cbd934cbcb748",
+    "bytes": 9203
+  },
+  {
+    "path": "requirements.lock.txt",
+    "sha256": "dcc70457c29b6ad9a0f1177e01186bf91e3074386161616ee31f57b7b2665290",
+    "bytes": 370
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "07fa2471c9e60705760309ab79a1c3d25bb0b8c3417453e39b4346bb4e6d2833",
+    "bytes": 26
+  },
+  {
+    "path": "semesters.py",
+    "sha256": "02d8c2d134f0b18becae6dee41cbc8da1339096ec98938c719e0cdc5b5c7108d",
+    "bytes": 6557
+  },
+  {
+    "path": "server.py",
+    "sha256": "104823e9d79f7351a95fc3bb610af83aa3ea5cbc77f10875c1018fe2e9e502c5",
+    "bytes": 33971
+  },
+  {
+    "path": "setup_owner.py",
+    "sha256": "86bae5ca04eaae69e46772804776e45e00ce643b0eb6b6c3392b5e65d27c2d50",
+    "bytes": 1602
+  },
+  {
+    "path": "storage.py",
+    "sha256": "b9d8207f6a051bca893736da6bd1fd7a99a3e7a021fce2ec6299bcc2a3121562",
+    "bytes": 12252
+  },
+  {
+    "path": "study_launcher.py",
+    "sha256": "54e492d01ddb6cd0558c37b7c47b9172ac7fc6d0ee7eddeafba597f3b40281e4",
+    "bytes": 7861
+  },
+  {
+    "path": "study_setup.py",
+    "sha256": "40f36e854bbc4bbb3ab24545e2cd1f63f39d2d1bc149438b1350cc96f1bf1ffa",
+    "bytes": 2878
+  },
+  {
+    "path": "styles.css",
+    "sha256": "a477eb6222e45c4bddc45d4d1928c71c9a8324923d8df551b978ab8912486b2b",
+    "bytes": 22349
+  },
+  {
+    "path": "supabase-root.crt",
+    "sha256": "700723581420dd1ac98fd7e9ac529f0ef210eadcaf87fc868a3ad7d114c2f3b7",
+    "bytes": 1367
+  },
+  {
+    "path": "task_planner.py",
+    "sha256": "9a1fed7e1b8a6bec030c072ab7864a85f66fa499346f71831f8ad8bcef847e10",
+    "bytes": 35017
+  },
+  {
+    "path": "tasks.css",
+    "sha256": "901fc402f84c8e0e42b9a5d0e4b3b59561ef848ec180d77ca79c535cda458244",
+    "bytes": 1484
+  },
+  {
+    "path": "tasks.js",
+    "sha256": "79d7fa61990f53eed6129ebb04cfec1fab9156218058c7a90b1a31e395df8d65",
+    "bytes": 16399
+  },
+  {
+    "path": "test_accounts.py",
+    "sha256": "e9c6455ac1db5d1a9665d0d65d8b149c5f094e44071738d1012c7f7c5c30ac98",
+    "bytes": 15571
+  },
+  {
+    "path": "test_calendar_agent.py",
+    "sha256": "ac04b9f7cb34271f6927a011ab37a7cdc50cf690d24e3ce1e6f9a93b733748df",
+    "bytes": 10763
+  },
+  {
+    "path": "test_course_xlsx.py",
+    "sha256": "46c5c297579074b149260a44d786b0bee5400a6a0683335385f11187d9c56b5e",
+    "bytes": 8475
+  },
+  {
+    "path": "test_local_test.py",
+    "sha256": "7bcc77c6989aec71a47340b63dca1e8b9c89338a508d8b44edaa811a8e274fba",
+    "bytes": 3108
+  },
+  {
+    "path": "test_no_email.py",
+    "sha256": "b880305cfff6bef182a051bb2ff6b7d8b603c0b8b0b89a2d88211d05c0620907",
+    "bytes": 8188
+  },
+  {
+    "path": "test_persistence.py",
+    "sha256": "b631360d111e5b1448b0c60b193903f34ea760b3744310219a09ab875793daf8",
+    "bytes": 8992
+  },
+  {
+    "path": "test_round2.py",
+    "sha256": "6e7db89a69bfecca1be1fb5c5d8a265b653b07063011c2f5201bf6e63478e1b0",
+    "bytes": 17156
+  },
+  {
+    "path": "test_round3.py",
+    "sha256": "8d690a7e6a73a939cf5092d2fd86b3c1c380f3bf335c9d73feae78194e987228",
+    "bytes": 17262
+  },
+  {
+    "path": "test_round5_agent.py",
+    "sha256": "cf46fbcaa47d8a6b23e4f69acbcf0da61d83ed2bb93501511081b77de00711a0",
+    "bytes": 7232
+  },
+  {
+    "path": "validation.py",
+    "sha256": "8ac30b481dba00e5490a463ba869f2a2482dee00504f7af59789d618e09b69f5",
+    "bytes": 12132
+  },
+  {
+    "path": "启动课程版.cmd",
+    "sha256": "0feafb69f22cf1fc94cb58af36019f8e2d551f58e4be52fd26e6bad3df7bff8d",
+    "bytes": 150
+  }
+]

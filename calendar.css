@@ -1,0 +1,80 @@
+.timeline-frame {
+  --ruler-width: 64px;
+  --day-columns: minmax(0, 1fr);
+  margin-right: 18px;
+}
+
+.week-viewport .timeline-frame {
+  --day-columns: repeat(7, minmax(0, 1fr));
+  min-width: 685px;
+  margin-right: 0;
+}
+
+.week-header, .timeline {
+  display: grid;
+  grid-template-columns: var(--ruler-width) var(--day-columns);
+}
+
+.week-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+
+.week-header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 3px;
+  color: #655e75;
+  background: white;
+  border: 0;
+  border-left: 1px solid var(--line);
+  font-size: 11px;
+}
+
+.week-header button[aria-pressed="true"] { background: #f4f1ff; }
+.week-header button.is-today strong {
+  background: var(--purple);
+  color: white;
+  padding: 3px 6px;
+  border-radius: 6px;
+}
+
+.timeline { margin: 0 0 20px; background: none; }
+.time-ruler, .timeline-column { position: relative; min-width: 0; }
+.time-ruler { z-index: 4; background: white; }
+.time-label { right: 12px; }
+.time-label:first-child { transform: translateY(2px); }
+.timeline-column {
+  border-left: 1px solid var(--line);
+  background-image: repeating-linear-gradient(to bottom, #eeedf4 0 1px, transparent 1px 60px);
+}
+.week-viewport .timeline-column.is-today { background-color: #faf9ff; }
+.timeline-column .calendar-event {
+  left: calc(4px + var(--lane) * (100% - 4px) / var(--lanes));
+  width: calc((100% - 4px) / var(--lanes) - 4px);
+  right: auto;
+  min-height: 0;
+  padding: 5px 8px;
+}
+.timeline-column .calendar-event:focus-visible { outline-offset: -2px; }
+.week-viewport .calendar-event { padding: 4px 5px; }
+.calendar-event strong, .calendar-event small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.week-viewport .calendar-event .event-type { display: none; }
+.week-viewport .calendar-event.has-conflict .event-type { display: block; float: none; }
+.calendar-event.has-conflict { border-color: #d46b7b; }
+
+@media (max-width: 760px) {
+  .timeline-frame { --ruler-width: 47px; margin-right: 8px; }
+  .week-viewport .time-ruler, .week-header > span { position: sticky; left: 0; background: white; }
+  .week-header > span { z-index: 1; }
+}
+
+/* Page titles are intentionally omitted to keep the working views compact. */
+.page-heading { display: none !important; }
+.calendar-toolbar { flex-wrap: wrap; }
+@media(max-width:760px) { .calendar-toolbar .calendar-add { padding:7px 8px; font-size:10px; } }

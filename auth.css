@@ -1,0 +1,23 @@
+[hidden] { display: none !important; }
+.auth-screen nav, .auth-screen #notification, .auth-screen .small-avatar, .auth-screen .account-control { display: none !important; }
+.auth-screen #main { min-height: calc(100vh - 140px); display: grid; place-items: center; padding: 36px 20px; }
+.auth-layout { width: min(900px,100%); display: grid; grid-template-columns: 1fr 420px; align-items: center; gap: 70px; }
+.auth-intro .auth-mark { display: inline-grid; place-items: center; width: 60px; height: 60px; border-radius: 20px; background: #eee9ff; color: #7966cd; font-size: 35px; }
+.auth-intro h1 { font-size: 36px; line-height: 1.5; font-weight: 600; color: #39334d; letter-spacing: 1px; }
+.auth-intro p { color: #827b93; line-height: 2; font-size: 14px; }
+.auth-card { background: white; border: 1px solid #ede9f3; border-radius: 24px; padding: 32px; box-shadow: 0 18px 60px #6552800a; }
+.auth-card h2 { margin: 0 0 8px; font-size: 23px; color: #39334d; }
+.auth-subtitle { color: #90879d; line-height: 1.7; font-size: 13px; margin: 0 0 24px; }
+.auth-card form, .account-form { display: grid; gap: 16px; }
+.auth-card .field { display: grid; gap: 8px; font-size: 13px; }
+.auth-card input { width: 100%; box-sizing: border-box; background: #faf9fc; border: 1px solid #e7e1ee; border-radius: 10px; padding: 12px; color: #3f3852; font: inherit; }
+.auth-card input:focus { outline: 2px solid #c5b8ec; outline-offset: 1px; }
+.auth-card .button { width: 100%; justify-content: center; margin-top: 4px; }
+.auth-links { display: flex; gap: 14px; justify-content: center; margin-top: 22px; font-size: 13px; }
+.auth-links a { color: #7762be; text-decoration: none; }
+.auth-feedback { margin: 0; min-height: 20px; line-height: 1.6; color: #8c4665; font-size: 13px; }
+.auth-feedback.success { color: #477e6a; }
+.auth-card button:disabled { opacity: .6; cursor: wait; }
+.account-info { color: #81768f; line-height: 1.8; font-size: 13px; }
+.account-divider { border: 0; border-top: 1px solid #eee9f3; margin: 8px 0; }
+@media(max-width:800px) { .auth-layout { grid-template-columns: 1fr; max-width: 430px; gap: 28px; } .auth-intro h1 { font-size: 25px; margin: 12px 0; } .auth-intro p { display:none; } .auth-intro .auth-mark { width:42px;height:42px;border-radius:14px;font-size:25px; } .auth-card { padding:25px; } .header-right { gap: 8px; } }
