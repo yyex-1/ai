@@ -1,0 +1,661 @@
+{
+  "assembled_at": "2026-12-28",
+  "scope": "既有本地材料与今日实际复核；非既有Git历史",
+  "local_development_period_supported": [
+    "2026-12-09",
+    "2026-12-28"
+  ],
+  "git_publication_started": "2026-12-28",
+  "git_two_week_span_met": false,
+  "limitations": [
+    "文件系统与ZIP成员时间不是不可篡改的第三方时间戳",
+    "发布包白名单不同，移除路径不必然表示功能被删除",
+    "摘录展示当时状态，功能以当前实现和本轮测试为准",
+    "历史报告中AI辅助开发工作不等同于学生逐行独立编写",
+    "是否以本地证据替代Git跨度要求由教师认定"
+  ],
+  "reports": [
+    {
+      "source_name": "第一轮检查与上线方案-2026-12-09.md",
+      "excerpt_path": "history/01-第一轮检查与上线方案-2026-12-09.md",
+      "original_sha256": "b2b4cdafa7bdf9c159651e7cee74ca4a8079c8b4f1602158fb17629309192746",
+      "filesystem_modified_time": "2026-12-09T21:51:36.450476+08:00",
+      "date_statements_in_original": [
+        "检查日期：2026 年 12 月 9 日，北京时间。目标日期：2026 年 12 月 13 日，周日。"
+      ],
+      "excerpt_original_lines": [
+        1,
+        55
+      ]
+    },
+    {
+      "source_name": "无邮箱账号方案与验证-2026-12-09.md",
+      "excerpt_path": "history/02-无邮箱账号方案与验证-2026-12-09.md",
+      "original_sha256": "7b8a99ab32e3842cba6cd9c0edc354caf5cbb1fb12c4d006f2cfd067228f7da4",
+      "filesystem_modified_time": "2026-12-09T22:33:42.021842+08:00",
+      "date_statements_in_original": [
+        "更新日期：2026 年 12 月 9 日。此文件更新第二轮交付范围，邮箱相关旧要求以本文件为准。"
+      ],
+      "excerpt_original_lines": [
+        1,
+        53
+      ]
+    },
+    {
+      "source_name": "第三轮实施与验证报告-2026-12-09.md",
+      "excerpt_path": "history/03-第三轮实施与验证报告-2026-12-09.md",
+      "original_sha256": "3e19b1f3b0cc1cba1b5ea179badf54a269154c3fe9323c44e048e6f3d2addc2b",
+      "filesystem_modified_time": "2026-12-10T10:35:57.947057+08:00",
+      "date_statements_in_original": [
+        "核对日期：2026 年 12 月 10 日。工作继续使用当前项目；未启动升级版连接正式数据库，未迁移数据，未向公网发布。",
+        "- 多学期课表档案。日历按查看日期显示对应学期课程；当前学期只控制默认编辑对象，个人日程日期不跟随学期切换。"
+      ],
+      "excerpt_original_lines": [
+        1,
+        55
+      ]
+    },
+    {
+      "source_name": "第五轮本地智能体实施与验证报告.md",
+      "excerpt_path": "history/04-第五轮本地智能体实施与验证报告.md",
+      "original_sha256": "0786f249fe3461a630707bd26a4be5506ba1347bc4230828ea476bbe9b324d5f",
+      "filesystem_modified_time": "2026-12-19T12:13:09.696931+08:00",
+      "date_statements_in_original": [],
+      "excerpt_original_lines": [
+        1,
+        55
+      ]
+    },
+    {
+      "source_name": "第六轮课表导入实施与验证报告.md",
+      "excerpt_path": "history/05-第六轮课表导入实施与验证报告.md",
+      "original_sha256": "1f35d4ee992191a332c03b2c877f12046b3d5acea0fe3a252782702023a29e31",
+      "filesystem_modified_time": "2026-12-19T20:52:03.451123+08:00",
+      "date_statements_in_original": [
+        "第五轮真实方舟闭环沿用既有合成测试记录 `.validation/round5-real-flow-result.json`：真实模型完成日程查询、对“今天五点”的时间澄清、新增/修改/删除预览；确认前日历未变，取消后未变，三次明确确认写入，重新读取确认结果正确；最后清理合成数据，且方舟配置未改变。本轮没有再次调用真实模型。"
+      ],
+      "excerpt_original_lines": [
+        1,
+        55
+      ]
+    },
+    {
+      "source_name": "第七轮课表识别实施与验证报告.md",
+      "excerpt_path": "history/06-第七轮课表识别实施与验证报告.md",
+      "original_sha256": "b724c830a3e2536d40c92b255f782f6c6cd829a88ef070e1c37a378c384ec70e",
+      "filesystem_modified_time": "2026-12-20T23:12:15.319755+08:00",
+      "date_statements_in_original": [
+        "OCR 词坐标用于对齐表头与课程单元格，避免一格漏字导致后续字段整体错列；处理中文空格和常见时间分隔符。课程预览显示名称、星期、起止时间、教学周、单双周、教师、教室，以及待核对、缺失、重复和冲突提示。只有节次时继续要求用户提供实际作息时间，学期由用户自己的学期列表选择，不推测日期或节次时间。"
+      ],
+      "excerpt_original_lines": [
+        1,
+        55
+      ]
+    },
+    {
+      "source_name": "第九轮本地任务提醒实施与验收报告.md",
+      "excerpt_path": "history/07-第九轮本地任务提醒实施与验收报告.md",
+      "original_sha256": "0c528bc0f054fd462cac39556a49a046aeaa166b4efcb96b0bc4b7c21b73aa9d",
+      "filesystem_modified_time": "2026-12-23T12:06:06.640372+08:00",
+      "date_statements_in_original": [],
+      "excerpt_original_lines": [
+        1,
+        55
+      ]
+    },
+    {
+      "source_name": "第十轮本地版整理与交付报告.md",
+      "excerpt_path": "history/08-第十轮本地版整理与交付报告.md",
+      "original_sha256": "42ba5e98df5ec2b302e8aeac09e2e295b257b475b7991c7b06ddd126cd2f736c",
+      "filesystem_modified_time": "2026-12-23T14:14:59.382670+08:00",
+      "date_statements_in_original": [],
+      "excerpt_original_lines": [
+        1,
+        55
+      ]
+    }
+  ],
+  "snapshots": [
+    {
+      "archive": "audit/round2-20261209/before-round2-code.zip",
+      "archive_sha256": "6b68b85220337848e6495006adb907b240bcb70132a12ae4d97aa826796a72c6",
+      "filesystem_modified_time": "2026-12-09T21:55:10.731549+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        9,
+        19,
+        58,
+        16
+      ],
+      "packaged_files": 27,
+      "source_file_count": 15,
+      "added_source_paths": [
+        "accounts.py",
+        "app.js",
+        "auth.css",
+        "auth.js",
+        "backup_database.py",
+        "calendar.css",
+        "index.html",
+        "mailer.py",
+        "model_config.py",
+        "server.py",
+        "storage.py",
+        "styles.css",
+        "test_accounts.py",
+        "test_persistence.py",
+        "validation.py"
+      ],
+      "removed_source_paths": [],
+      "changed_source_files": []
+    },
+    {
+      "archive": "dist/xuexu-round2-code.zip",
+      "archive_sha256": "3763d5764f4f2f4534cf52c481c4be6bff9b2998e3c559e856aafbbc65cbdacd",
+      "filesystem_modified_time": "2026-12-09T22:14:04.802503+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        9,
+        22,
+        14,
+        4
+      ],
+      "packaged_files": 34,
+      "source_file_count": 17,
+      "added_source_paths": [
+        "build_release.py",
+        "config.py",
+        "hosting_preflight.py",
+        "proxy_security.py"
+      ],
+      "removed_source_paths": [
+        "test_accounts.py",
+        "test_persistence.py"
+      ],
+      "changed_source_files": [
+        {
+          "file": "accounts.py",
+          "lines_added": 7,
+          "lines_removed": 3
+        },
+        {
+          "file": "auth.js",
+          "lines_added": 6,
+          "lines_removed": 2
+        },
+        {
+          "file": "mailer.py",
+          "lines_added": 82,
+          "lines_removed": 17
+        },
+        {
+          "file": "server.py",
+          "lines_added": 50,
+          "lines_removed": 25
+        },
+        {
+          "file": "storage.py",
+          "lines_added": 9,
+          "lines_removed": 1
+        },
+        {
+          "file": "validation.py",
+          "lines_added": 38,
+          "lines_removed": 1
+        }
+      ]
+    },
+    {
+      "archive": "dist/xuexu-round2-no-email-code.zip",
+      "archive_sha256": "36deab39c2f2afc8cd4bad69c6b5e7fd666224cb66625de909c54c5ccf09e2c5",
+      "filesystem_modified_time": "2026-12-09T22:34:36.973263+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        9,
+        22,
+        34,
+        36
+      ],
+      "packaged_files": 34,
+      "source_file_count": 17,
+      "added_source_paths": [],
+      "removed_source_paths": [],
+      "changed_source_files": [
+        {
+          "file": "accounts.py",
+          "lines_added": 10,
+          "lines_removed": 4
+        },
+        {
+          "file": "auth.js",
+          "lines_added": 27,
+          "lines_removed": 9
+        },
+        {
+          "file": "build_release.py",
+          "lines_added": 1,
+          "lines_removed": 1
+        },
+        {
+          "file": "config.py",
+          "lines_added": 7,
+          "lines_removed": 0
+        },
+        {
+          "file": "mailer.py",
+          "lines_added": 2,
+          "lines_removed": 1
+        },
+        {
+          "file": "server.py",
+          "lines_added": 22,
+          "lines_removed": 7
+        }
+      ]
+    },
+    {
+      "archive": "dist/xuexu-round3-code.zip",
+      "archive_sha256": "17018458be507ef2acaa6755bd16b5c0f0682b462ee01374682a8cb959659eb8",
+      "filesystem_modified_time": "2026-12-10T10:22:58.563639+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        10,
+        10,
+        22,
+        58
+      ],
+      "packaged_files": 44,
+      "source_file_count": 23,
+      "added_source_paths": [
+        "attachments.py",
+        "backup_bundle.py",
+        "course_import.py",
+        "files.css",
+        "files.js",
+        "semesters.py"
+      ],
+      "removed_source_paths": [],
+      "changed_source_files": [
+        {
+          "file": "app.js",
+          "lines_added": 8,
+          "lines_removed": 7
+        },
+        {
+          "file": "auth.js",
+          "lines_added": 4,
+          "lines_removed": 2
+        },
+        {
+          "file": "build_release.py",
+          "lines_added": 1,
+          "lines_removed": 1
+        },
+        {
+          "file": "config.py",
+          "lines_added": 3,
+          "lines_removed": 0
+        },
+        {
+          "file": "hosting_preflight.py",
+          "lines_added": 8,
+          "lines_removed": 1
+        },
+        {
+          "file": "index.html",
+          "lines_added": 2,
+          "lines_removed": 0
+        },
+        {
+          "file": "server.py",
+          "lines_added": 152,
+          "lines_removed": 12
+        },
+        {
+          "file": "storage.py",
+          "lines_added": 29,
+          "lines_removed": 21
+        },
+        {
+          "file": "validation.py",
+          "lines_added": 11,
+          "lines_removed": 10
+        }
+      ]
+    },
+    {
+      "archive": "dist/xuexu-student-b1-20261218.zip",
+      "archive_sha256": "b1511b25faad8aca86ac0ac845c7e22ad9c002fcca6ef91e5302b7c0f6299b14",
+      "filesystem_modified_time": "2026-12-18T19:52:47.457405+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        18,
+        19,
+        52,
+        46
+      ],
+      "packaged_files": 31,
+      "source_file_count": 23,
+      "added_source_paths": [
+        "cloud_backup.py",
+        "object_store.py",
+        "pg_backend.py"
+      ],
+      "removed_source_paths": [
+        "backup_bundle.py",
+        "backup_database.py",
+        "build_release.py"
+      ],
+      "changed_source_files": [
+        {
+          "file": "accounts.py",
+          "lines_added": 1,
+          "lines_removed": 1
+        },
+        {
+          "file": "app.js",
+          "lines_added": 60,
+          "lines_removed": 9
+        },
+        {
+          "file": "attachments.py",
+          "lines_added": 51,
+          "lines_removed": 10
+        },
+        {
+          "file": "auth.js",
+          "lines_added": 10,
+          "lines_removed": 2
+        },
+        {
+          "file": "config.py",
+          "lines_added": 8,
+          "lines_removed": 1
+        },
+        {
+          "file": "files.js",
+          "lines_added": 2,
+          "lines_removed": 1
+        },
+        {
+          "file": "server.py",
+          "lines_added": 38,
+          "lines_removed": 5
+        },
+        {
+          "file": "storage.py",
+          "lines_added": 9,
+          "lines_removed": 0
+        },
+        {
+          "file": "styles.css",
+          "lines_added": 3,
+          "lines_removed": 0
+        }
+      ]
+    },
+    {
+      "archive": "dist/xuexu-student-b3-deploy-20261218.zip",
+      "archive_sha256": "97f386dbcbaf245c050178e885b124c77fd24a0b85280234833f798e57e8384b",
+      "filesystem_modified_time": "2026-12-18T21:16:45.141205+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        18,
+        21,
+        16,
+        44
+      ],
+      "packaged_files": 34,
+      "source_file_count": 25,
+      "added_source_paths": [
+        "agent.js",
+        "calendar_agent.py"
+      ],
+      "removed_source_paths": [],
+      "changed_source_files": [
+        {
+          "file": "app.js",
+          "lines_added": 7,
+          "lines_removed": 9
+        },
+        {
+          "file": "auth.js",
+          "lines_added": 1,
+          "lines_removed": 1
+        },
+        {
+          "file": "cloud_backup.py",
+          "lines_added": 17,
+          "lines_removed": 6
+        },
+        {
+          "file": "index.html",
+          "lines_added": 1,
+          "lines_removed": 0
+        },
+        {
+          "file": "model_config.py",
+          "lines_added": 40,
+          "lines_removed": 0
+        },
+        {
+          "file": "pg_backend.py",
+          "lines_added": 3,
+          "lines_removed": 0
+        },
+        {
+          "file": "server.py",
+          "lines_added": 38,
+          "lines_removed": 3
+        },
+        {
+          "file": "storage.py",
+          "lines_added": 7,
+          "lines_removed": 4
+        },
+        {
+          "file": "validation.py",
+          "lines_added": 2,
+          "lines_removed": 0
+        }
+      ]
+    },
+    {
+      "archive": "dist/xuexu-student-b3-cloudfix-host-20261219.zip",
+      "archive_sha256": "bea2f62dcf3a19c167d4fc94ca7f4277b2b5d9aa65df5346b9e121bcca04d2c8",
+      "filesystem_modified_time": "2026-12-19T09:48:52.609993+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        19,
+        9,
+        48,
+        52
+      ],
+      "packaged_files": 34,
+      "source_file_count": 25,
+      "added_source_paths": [],
+      "removed_source_paths": [],
+      "changed_source_files": [
+        {
+          "file": "proxy_security.py",
+          "lines_added": 2,
+          "lines_removed": 0
+        },
+        {
+          "file": "server.py",
+          "lines_added": 1,
+          "lines_removed": 1
+        }
+      ]
+    },
+    {
+      "archive": "dist/xuexu-local-round10.zip",
+      "archive_sha256": "208df8327a4ef72dcc8ebcbf5cee5136770770d168fac794297c5a0608f3ddc9",
+      "filesystem_modified_time": "2026-12-23T13:41:06.377112+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        23,
+        13,
+        41,
+        6
+      ],
+      "packaged_files": 41,
+      "source_file_count": 32,
+      "added_source_paths": [
+        "backup_bundle.py",
+        "course_agent_import.py",
+        "local_ark.py",
+        "local_compat.py",
+        "local_test.py",
+        "reminders.css",
+        "reminders.js",
+        "reminders.py",
+        "study_launcher.py",
+        "study_setup.py"
+      ],
+      "removed_source_paths": [
+        "cloud_backup.py",
+        "hosting_preflight.py",
+        "pg_backend.py"
+      ],
+      "changed_source_files": [
+        {
+          "file": "agent.js",
+          "lines_added": 59,
+          "lines_removed": 7
+        },
+        {
+          "file": "app.js",
+          "lines_added": 76,
+          "lines_removed": 15
+        },
+        {
+          "file": "attachments.py",
+          "lines_added": 121,
+          "lines_removed": 2
+        },
+        {
+          "file": "auth.js",
+          "lines_added": 5,
+          "lines_removed": 3
+        },
+        {
+          "file": "calendar_agent.py",
+          "lines_added": 38,
+          "lines_removed": 1
+        },
+        {
+          "file": "course_import.py",
+          "lines_added": 53,
+          "lines_removed": 7
+        },
+        {
+          "file": "files.css",
+          "lines_added": 15,
+          "lines_removed": 4
+        },
+        {
+          "file": "files.js",
+          "lines_added": 6,
+          "lines_removed": 5
+        },
+        {
+          "file": "index.html",
+          "lines_added": 3,
+          "lines_removed": 0
+        },
+        {
+          "file": "model_config.py",
+          "lines_added": 26,
+          "lines_removed": 9
+        },
+        {
+          "file": "server.py",
+          "lines_added": 152,
+          "lines_removed": 11
+        },
+        {
+          "file": "storage.py",
+          "lines_added": 5,
+          "lines_removed": 0
+        },
+        {
+          "file": "styles.css",
+          "lines_added": 6,
+          "lines_removed": 0
+        },
+        {
+          "file": "validation.py",
+          "lines_added": 6,
+          "lines_removed": 1
+        }
+      ]
+    },
+    {
+      "archive": "dist/xuexu-local-round8.zip",
+      "archive_sha256": "91f361fd8151062a218cc72f247f0df6812da5b58cd52b1dec2c0ef8e6222dc7",
+      "filesystem_modified_time": "2026-12-23T17:51:07.253131+08:00",
+      "latest_zip_member_time_local": [
+        2026,
+        12,
+        23,
+        17,
+        51,
+        6
+      ],
+      "packaged_files": 44,
+      "source_file_count": 35,
+      "added_source_paths": [
+        "task_planner.py",
+        "tasks.css",
+        "tasks.js"
+      ],
+      "removed_source_paths": [],
+      "changed_source_files": [
+        {
+          "file": "agent.js",
+          "lines_added": 5,
+          "lines_removed": 1
+        },
+        {
+          "file": "app.js",
+          "lines_added": 4,
+          "lines_removed": 4
+        },
+        {
+          "file": "index.html",
+          "lines_added": 3,
+          "lines_removed": 1
+        },
+        {
+          "file": "local_compat.py",
+          "lines_added": 2,
+          "lines_removed": 2
+        },
+        {
+          "file": "server.py",
+          "lines_added": 51,
+          "lines_removed": 2
+        },
+        {
+          "file": "storage.py",
+          "lines_added": 20,
+          "lines_removed": 16
+        },
+        {
+          "file": "study_launcher.py",
+          "lines_added": 2,
+          "lines_removed": 2
+        }
+      ]
+    }
+  ]
+}
